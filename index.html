@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title> Tapas Portfolio </title>
+        <!--Link to external CSS below-->
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="site-container">
+            <h1> Tapas Kar </h1>
+            <h2> Software Engineer </h2>
+            <a href="resume.pdf"> View Resume </a>
+            <div class="nav-container">
+                <a class="nav-item" href="#about">About</a>
+                <a class="nav-item" href="#experience">Experience</a>
+                <a class="nav-item" href="#projects">Projects</a>
+                <a class="nav-item" href="#skills">Skills</a>
+                <a class="nav-item" href="#education">Education</a>
+                <a class="nav-item" href="#contact">Contact Me</a>
+            </div>
+            <img src="Github_photo.jpg" class="profile-pic" alt="The same profile photo from LinkedIn and GitHub" width="150" height="450">
+            <section id="about">
+                <h3>About:</h3> I am a Software Engineer with 3+ years of experience
+            </section>
+            <section id="experience">
+                <h3>Experience:</h3>
+                    <div class="experience-header">
+                        <h4>Rimidi, Inc.</h4>
+                        <span>Atlanta, Georgia, USA | May 2023 - October 2025</span>
+                    </div>
+                    <h4>Software Engineer</h4>
+                    <ul>
+                        <li>Designed and implemented an event-driven notification platform processing real-time telemetry streams using Python, Django,
+        and AWS, enabling automated alert generation and reducing manual monitoring across production workflows</li>
+                        <li>Architected a cloud-native monitoring and observability system using Terraform, AWS CloudWatch alarms, and Grafana
+        dashboards to track CPU and memory thresholds, triggering Slack + SMS alerts and reducing incident response time by 30%</li>
+                        <li>Resolved 50+ production SLA incidents per quarter by analyzing distributed service logs and infrastructure telemetry, reducing
+        mean resolution time by 35% and decreasing support tickets from 25/day to 5/day</li>
+                        <li>Developed backend services and data processing pipelines using Python, Django, JavaScript, and SQL, deploying Dockerized
+        applications on AWS ECS through automated CI/CD pipelines with Jenkins and GitHub Actions</li>
+                        <li>Constructed RESTful APIs and asynchronous data ingestion pipelines integrating multiple external systems using webhooks and
+        cron jobs, onboarding production environments for EHR (Epic, eCW, Athena) and devices (Dexcom, Libre, Continua)</li>
+                    </ul>
+                    <div class="experience-header">
+                        <h4>Amazon.com, Inc. - Alexa Devices</h4>
+                        <span>Seattle, Washington, USA | June 2022 - January 2023</span>
+                    </div>
+                    <h4>Software Development Engineer</h4>
+                    <ul>
+                        <li>Engineered Java/Spring Boot microservices for Amazon Thermostat Vacation Mode, enabling reliable 'Away' scheduling via Alexa
+        and physical device with consistent cross-device state synchronization across distributed services</li>
+                        <li>Strengthened frontend reliability using TypeScript, React Native, and Node.js, reducing QA validation cycles by 25% through
+        debugging and workflow improvements</li>
+                        <li>Accelerated system responsiveness by 15% by optimizing device state management workflows and telemetry ingestion pipelines
+        backed by AWS EC2, Lambda, DynamoDB, S3, and SQS</li>
+                        <li>Implemented unit and integration testing frameworks using JUnit and Mockito to validate microservice functionality and
+        increase regression coverage in CI/CD pipelines</li>
+                        <li>Improved codebase quality across 150+ Java files by resolving 3000+ Checkstyle and 70+ FindBugs issues, reducing CI/CD
+        deployment failures and increasing long-term maintainability</li>
+                    </ul>
+                    <div class="experience-header">
+                        <h4>Ira A Fulton School of Engineering - Arizona State University</h4>
+                        <span>Tempe, Arizona, USA | August 2020 - January 2021</span>
+                    </div>
+                    <h4>Classroom Technical Assistant</h4>
+                    <ul>
+                        <li>BlackMagic Equalizer equipment to adjust audio and video quality for remote students</li>
+                    </ul>
+                    <div class="experience-header">
+                        <h4>Ben and Maytee Fisch College of Pharmacy - The University of Texas at Tyler</h4>
+                        <span>Tyler, Texas, USA | June 2019 - January 2020</span>
+                    </div>
+                    <h4>Undergraduate Research Assistant</h4>
+                    <ul>
+                        <li> Developed and evaluated NLP and machine learning pipelines in Python using NLTK and scikit-learn to analyze large collections
+        of unstructured text data for sentiment analysis and classification tasks</li>
+                        <li>Built scalable data processing workflows using MySQL and exploratory Apache Spark pipelines for data cleaning, feature
+        engineering, and model evaluation across domain-specific datasets</li>
+                    </ul>
+                    <div class="experience-header">
+                        <h4>Department of Computer Science - The University of Texas at Tyler</h4>
+                        <span>Tyler, Texas, USA | October 2018 - May 2019</span>
+                    </div>
+                    <h4>Undergraduate Teaching Assistant</h4>
+                    <ul>
+                        <li>Used Logisim to teach students about Logic gates and how to build processors for operations</li>
+                        <li>Helped teacher grade assignments and tests</li>
+                        <li>Helped students from Computer Science, Computer Information Science, and Information Technology majors understand Computer Organization and Architecture concepts</li>
+                    </ul>
+                    <div class="experience-header">
+                        <h4>Patriots Academic Success Services - The University of Texas at Tyler</h4>
+                        <span>Tyler, Texas, USA | August 2017 - December 2018</span>
+                    </div>
+                    <h4>Mathematics & Physics Tutor</h4>
+                    <ul>
+                        <li>Tutored engineering, nursing, and pre-med majors Calculus 1, Calculus 2, and Physics 1</li>
+                        <li>Bloom's Taxonomy</li>
+                    </ul>
+            </section>
+            <section id="projects">
+                <h3>Projects:</h3>
+                <ul>
+                    <li><a href="https://github.com/tapas-kar/agentic-stock-research-copilot">Agentic Stock Research Copilot</a>: a Python tool that turns market data and news into a cited research memo.</li>
+                    <li><a href="https://github.com/tapas-kar/ai-in-python-stock-prediction">AI in Python Stock Prediction</a>: LSTM models on historical S&P 500 data.</li>
+                </ul>
+            </section>
+            <section id="skills">
+                <h3>Skills:</h3>
+                <li><b>Programming Languages:</b> Python, Java, SQL, JavaScript, Node.js, Bash</li>
+                <li><b>Frameworks:</b> Django, Spring Boot, React, React Native</li>
+                <li><b>Cloud & Infrastructure:</b> AWS (EC2, ECS, Lambda, S3, SQS, CloudWatch), Docker, Terraform, Grafana, Prometheus</li>
+                <li><b>Databases & Testing:</b> PostgreSQL, MySQL, DynamoDB, Redis, Pytest, JUnit, Mockito</li>
+                <li><b>Tools & Practices:</b> Git, CI/CD, Jenkins, Github Actions, Postman, REST APIs, Microservices, Distributed Systems, Debugging, Root-Cause Analysis, Observability, Agile</li>
+            </section>
+            <section id="education">
+                <h3>Education:</h3>
+                <b>Arizona State University:</b> Master of Science Robotics and Autonomous Systems with concentration in Artificial Intelligence - Tempe, Arizona, USA <br>
+                <b>The University of Texas at Tyler:</b> Bachelor of Science Computer Science with minor in Mathematics - Tyler, Texas, USA <br>
+            </section>
+            <section id="contact">
+                <h3>Contact Me:</h3>
+                <li>Email: <a href="mailto:tkar524@gmail.com">tkar524@gmail.com</a></li>
+                <li>LinkedIn: <a href="https://www.linkedin.com/in/tapaskar123/" target="_blank">LinkedIn Profile</a></li>
+                <li>GitHub: <a href="https://github.com/tapas-kar" target="_blank">GitHub Profile</a></li>
+    
+            </section>
+        </div>
+    </body>
+</html>

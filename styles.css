@@ -1,0 +1,95 @@
+/* 1. Design variables */
+:root {
+    --background-color: #f8fafc;
+    --text-color: #1e293b;
+    --muted-text-color: #64748b;
+    --accent-color: #2563eb;
+    --content-width: 1100px;
+    --section-spacing: 64px;
+}
+
+/* 2. Basic page styling */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* 3. Content width */
+.site-container {
+    width: min(90%, var(--content-width));
+    margin-inline: auto;
+}
+
+/* 4. Typography */
+h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+h2 {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: var(--muted-text-color);
+    margin-top: 4px;
+}
+
+h3 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+/* 5. Navigation */
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.nav-item {
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-item:hover {
+    color: var(--accent-color);
+}
+
+/* 6. Links */
+a {
+    color: var(--accent-color);
+}
+
+a:hover {
+    color: #1d4ed8;
+}
+
+/* 7. Consistent section spacing */
+section {
+    margin-top: var(--section-spacing);
+}
