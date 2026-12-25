@@ -94,3 +94,16 @@ a:hover {
 section {
     margin-top: var(--section-spacing);
 }
+
+/* 8. Profile photo */
+.profile-pic {
+    display: block;
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: center 12%;
+    margin-top: 24px;
+    border-radius: 12px;
+}
