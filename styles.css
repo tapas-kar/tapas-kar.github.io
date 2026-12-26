@@ -115,6 +115,11 @@ section {
     padding-block: 32px;
 }
 
+/* Comfortable line length for paragraphs */
+.prose p {
+    max-width: 65ch;
+}
+
 /* 10. Tablets and wider */
 @media (min-width: 48rem) {
     .nav-container {
