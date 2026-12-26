@@ -120,6 +120,35 @@ section {
     max-width: 65ch;
 }
 
+/* Experience */
+.experience-header {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 40px;
+}
+
+.experience-header h3 {
+    margin: 0;
+}
+
+.experience-header span {
+    color: var(--muted-text-color);
+}
+
+.job-title {
+    margin-block: 4px 12px;
+}
+
+main ul {
+    max-width: 75ch;
+    padding-left: 20px;
+}
+
+main li {
+    margin-bottom: 8px;
+}
+
 /* 10. Tablets and wider */
 @media (min-width: 48rem) {
     .nav-container {
@@ -134,6 +163,17 @@ section {
     }
 
     .profile-pic {
+        flex-shrink: 0;
+    }
+
+    .experience-header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 24px;
+    }
+
+    .experience-header span {
         flex-shrink: 0;
     }
 }
