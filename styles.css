@@ -149,6 +149,37 @@ main li {
     margin-bottom: 8px;
 }
 
+/* Project cards */
+.project-grid {
+    display: grid;
+    gap: 24px;
+    max-width: none;
+    padding-left: 0;
+    list-style: none;
+}
+
+.card {
+    margin-bottom: 0;
+    padding: 24px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.card h3 {
+    margin: 0;
+}
+
+.card p {
+    max-width: 65ch;
+    margin-block: 8px 0;
+}
+
+.card-tech {
+    color: var(--muted-text-color);
+    font-size: 0.9rem;
+}
+
 /* 10. Tablets and wider */
 @media (min-width: 48rem) {
     .nav-container {
@@ -175,5 +206,16 @@ main li {
 
     .experience-header span {
         flex-shrink: 0;
+    }
+}
+
+/* 11. Desktops */
+@media (min-width: 64rem) {
+    .project-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .card-featured {
+        grid-column: 1 / -1;
     }
 }
