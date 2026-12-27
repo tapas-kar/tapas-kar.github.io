@@ -5,7 +5,7 @@
     --muted-text-color: #64748b;
     --accent-color: #2563eb;
     --content-width: 1100px;
-    --section-spacing: 64px;
+    --section-spacing: clamp(2.5rem, 2rem + 2.25vw, 4rem);
 }
 
 /* 2. Basic page styling */
@@ -34,7 +34,8 @@ body {
 
 /* 4. Typography */
 h1 {
-    font-size: 2.5rem;
+    font-size: clamp(2rem, 1.65rem + 1.5vw, 3rem);
+    line-height: 1.2;
     font-weight: 700;
     margin-top: 0;
     margin-bottom: 0;
@@ -48,7 +49,8 @@ h1 {
 }
 
 h2 {
-    font-size: 1.75rem;
+    font-size: clamp(1.375rem, 1.25rem + 0.55vw, 1.75rem);
+    line-height: 1.2;
     font-weight: 700;
     margin-top: 0;
     margin-bottom: 24px;
