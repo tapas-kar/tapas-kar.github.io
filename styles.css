@@ -66,12 +66,26 @@ h3, .job-title {
 
 /* 5. Navigation */
 .nav-container {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 16px;
     padding: 16px 0;
     border-bottom: 1px solid #e2e8f0;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+}
+
+.menu-button {
+    padding: 10px 16px;
+    background-color: transparent;
+    border: 2px solid var(--accent-color);
+    border-radius: 8px;
+    color: var(--accent-color);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
 }
 
 .nav-item {
@@ -210,9 +224,26 @@ main li {
     color: #ffffff;
 }
 
+/* Mobile menu: phones only */
+@media (width < 48rem) {
+    .menu-button[aria-expanded="false"]:not([hidden]) + .nav-links {
+        display: none;
+    }
+
+    .menu-button[aria-expanded="true"] + .nav-links {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 16px;
+    }
+}
+
 /* 10. Tablets and wider */
 @media (min-width: 48rem) {
-    .nav-container {
+    .menu-button {
+        display: none;
+    }
+
+    .nav-links {
         justify-content: space-between;
     }
 
