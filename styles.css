@@ -184,6 +184,32 @@ main li {
     font-size: 0.9rem;
 }
 
+/* Resume buttons */
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.button {
+    padding: 10px 16px;
+    border: 2px solid var(--accent-color);
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.button-primary {
+    background-color: var(--accent-color);
+    color: #ffffff;
+}
+
+.button-primary:hover {
+    background-color: #1d4ed8;
+    color: #ffffff;
+}
+
 /* 10. Tablets and wider */
 @media (min-width: 48rem) {
     .nav-container {
